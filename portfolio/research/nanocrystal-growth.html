@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Solvation and speciation in Mn₃O₄ nanocrystal growth — Jaeyeon Yang</title>
-  <meta name="description" content="I combined solvation free energies with an aqueous equilibrium model to compare manganese chemical potentials across six synthesis recipes. Testing the calculations also showed me which estimates were sufficiently stable to use in the comparison.">
+  <meta name="description" content="What changes in the synthesis solution when Mn₃O₄ grows as a continuous layer on a Co₃O₄ core or forms three-dimensional islands on top of that layer? I compare six recipes for which experimental growth patterns are already known.">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../style.css">
 </head>
@@ -13,7 +13,7 @@
   <header class="site-header">
     <div class="wrap nav-inner">
       <a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>Jaeyeon Yang</span></a>
-      <span class="masthead-field">Molecular simulation<br>&amp; electrochemistry</span>
+      <span class="masthead-field">Molecular simulation<br>&amp; experiment</span>
       <nav aria-label="Primary">
         <a href="../index.html#research">Research</a>
         <a href="../index.html#publications">Publications</a>
@@ -26,13 +26,15 @@
     <nav class="crumb" aria-label="Breadcrumb"><a href="../index.html#research">Research</a></nav>
     <p class="kicker">Solution thermodynamics</p>
     <h1>Solvation and speciation in Mn₃O₄ nanocrystal growth</h1>
-    <p class="detail-lede">I combined solvation free energies with an aqueous equilibrium model to compare manganese chemical potentials across six synthesis recipes. Testing the calculations also showed me which estimates were sufficiently stable to use in the comparison.</p>
+    <p class="detail-lede">What changes in the synthesis solution when Mn₃O₄ grows as a continuous layer on a Co₃O₄ core or forms three-dimensional islands on top of that layer? I compare six recipes for which experimental growth patterns are already known.</p>
     <p class="detail-meta">KENTECH<br>Undergraduate and graduate researcher with Myoung Hwan Oh and Geun Ho Gu<br>March 2025 – present</p>
     <div class="detail-body">
-      <h2>Comparing solution environments</h2>
-      <p>I used molecular dynamics and free energy perturbation to calculate how solvation changes with solution composition. I built an aqueous model of pH, ligand protonation, and manganese speciation so that the comparison also accounted for which chemical species were present.</p>
-      <h2>Deciding which estimates to retain</h2>
-      <p>Some free energy estimates varied with the starting configuration or the part of the molecular trajectory used for analysis. I revisited the system preparation and sampling windows, and set aside manganese oleate estimates that failed my uncertainty criterion. The current calculations describe species in solution. Incorporation at a growing crystal surface is a separate question.</p>
+      <figure class="detail-art research-figure"><img src="../assets/growth-cross-section.webp" alt="Cross-sections showing a continuous coating at left and islands on the coating at right." loading="lazy"><figcaption>Schematic cross-sections of one crystal face. Mn₃O₄ (brown) coats the Co₃O₄ core (gray). Three-dimensional islands can grow on the coating.</figcaption></figure>
+      <h2>From a recipe to a chemical potential</h2>
+      <p>I calculated solvation free energies of dissolved Mn species across solvent compositions using molecular dynamics and free energy perturbation. I also built an aqueous equilibrium model to estimate how pH and ligand protonation affect the concentration of each Mn species. Combining the solvation and concentration terms gave me an estimate of each species’ chemical potential across the six recipes.</p>
+      <h2>Connecting the solution to growth</h2>
+      <p>I am comparing those estimates with the observed morphologies. I tested how sensitive the free energies were to the starting structures and sampling windows and set aside manganese oleate estimates with high uncertainty. My longer-term goal is to use solution chemical potentials to screen new recipes before synthesis.</p>
+      <p><a class="source-link" href="https://doi.org/10.1038/s41586-019-1899-3">Experimental background: Oh et al., Nature (2020)</a></p>
       <h2 id="related-research">Related research</h2>
       <nav class="related-links" aria-labelledby="related-research">
         <a href="pet-methanolysis.html">Methoxide access to ester sites during PET methanolysis</a>
