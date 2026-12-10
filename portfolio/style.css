@@ -34,7 +34,7 @@ h1,h2,h3{font-family:var(--heading);font-weight:600}
 .hero{background:var(--paper);color:var(--ink);overflow:hidden}
 .hero-inner{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.14fr);align-items:center;min-height:clamp(25rem,35vw,32rem);gap:1.7rem;padding-block:1.85rem .65rem}
 .hero-copy{position:relative;z-index:1;padding-block:1.3rem}
-.feature-label,.topic,.venue,.kicker{font:650 .78rem/1.4 var(--sans);letter-spacing:.125em;text-transform:uppercase}
+.feature-label,.venue,.kicker{font:650 .78rem/1.4 var(--sans);letter-spacing:.125em;text-transform:uppercase}
 .feature-label{display:flex;align-items:center;gap:.7rem;color:var(--ink)}
 .feature-label>span{display:block;width:1.9rem;height:2px;background:var(--accent)}
 .hero h1{font-size:clamp(3.15rem,5.65vw,5.55rem);line-height:1.045;letter-spacing:-.03em;margin:.92rem 0 1.12rem;color:var(--ink)}
@@ -58,19 +58,19 @@ h1 sub{font-size:.55em;line-height:0;vertical-align:-.19em}
 .section-head>p{max-width:28rem;font-size:.97rem;line-height:1.55;color:var(--muted)}
 .filter-bar{display:flex;align-items:center;gap:1.7rem;flex-wrap:wrap;margin-bottom:1.65rem;border-block:1px solid var(--line)}
 .filter-bar button{position:relative;appearance:none;color:var(--muted);background:none;border:0;font:550 .93rem/1.35 var(--sans);cursor:pointer;padding:.88rem .05rem}
-[data-filter="transport"], [data-area="transport"] {
+[data-filter="transport"] {
   --marker-radius: 50%;
   --marker-angle: 0deg;
 }
-[data-filter="electrochemistry"], [data-area="electrochemistry"] {
+[data-filter="electrochemistry"] {
   --marker-radius: 0;
   --marker-angle: 0deg;
 }
-[data-filter="solvation"], [data-area="solvation"] {
+[data-filter="solvation"] {
   --marker-radius: 0;
   --marker-angle: 45deg;
 }
-.filter-bar button:not([data-filter="all"])::before, .project-card .topic::before {
+.filter-bar button:not([data-filter="all"])::before {
   content: "";
   display: inline-block;
   width: .62em;
@@ -90,8 +90,8 @@ h1 sub{font-size:.55em;line-height:0;vertical-align:-.19em}
 .card-image img{width:100%;height:100%;object-fit:cover;transition:transform .3s ease}
 .project-link:hover .card-image img{transform:scale(1.035)}.project-link:hover h3{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.15em}
 .card-copy{display:flex;flex-direction:column;align-items:flex-start;flex:1;padding-top:1rem;padding-bottom:.82rem}
-.topic,.venue,.kicker{color:var(--link);font-size:.73rem}
-.project-card .topic{color:var(--ink)}
+.venue,.kicker{color:var(--link);font-size:.73rem}
+.project-card .topic{font:400 .875rem/1.4 var(--sans);color:var(--muted)}
 .card-copy h3{font-size:clamp(1.4rem,2.05vw,1.98rem);line-height:1.13;letter-spacing:-.04em;margin:.36rem 0 .52rem}
 .card-summary{font-size:1rem;line-height:1.53;color:var(--muted)}
 .card-record{margin-top:auto;padding-top:1rem;color:var(--muted);font-size:.82rem}
